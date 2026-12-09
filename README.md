@@ -8,8 +8,7 @@ Desenvolvedora Web apaixonada por tecnologia, desafios e por criar soluções qu
 
 ### 🌟 Sobre mim
 
-- 💼 Desenvolvedora na **Starplast**
-- 🛠️ Já atuei como Analista de Suporte e também como Desenvolvedora Web na Soma Soluções
+- 🛠️ Já atuei como Analista de Suporte, também como Desenvolvedora Web na **Soma Soluções** e Desenvolvedora na **Starplast**
 - 📚 Em constante evolução com foco nas tecnologias mais atuais
 - 👩‍🎓 Estudando e me profissionalizando para me tornar uma dev cada vez mais completa
 - 🎯 Foco, dedicação e aprendizado fazem parte da minha jornada
@@ -28,14 +27,6 @@ Desenvolvedora Web apaixonada por tecnologia, desafios e por criar soluções qu
 ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) &nbsp;
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) &nbsp;
 ![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat&logo=oracle&logoColor=white) &nbsp;
-
----
-
-### 🚧 Projetos em construção ou destaque
-
-- 💳 Gerador de Boletos com Boleto2Net (C#)
-- 📊 Dashboard em Angular com ag-Grid
-- 🌿 Aplicação de Aromaterapia e Essências
 
 ---
 
